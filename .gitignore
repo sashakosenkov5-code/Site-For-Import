@@ -1,0 +1,6 @@
+tmp/
+*_old
+*_backup_
+Thumbs.db
+.DS_Store
+EOF
